@@ -25,6 +25,7 @@ Consistency · Resilience · Migration · AI-Native
 ![React](https://img.shields.io/badge/React-181717?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-181717?style=flat-square&logo=vite&logoColor=white)
+![JSP](https://img.shields.io/badge/JSP-181717?style=flat-square)
 
 **Database**
 
@@ -48,6 +49,7 @@ Consistency · Resilience · Migration · AI-Native
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-181717?style=flat-square&logo=cloudflare&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-181717?style=flat-square&logo=jenkins&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-181717?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-181717?style=flat-square&logo=githubactions&logoColor=white)
 ![nginx](https://img.shields.io/badge/nginx-181717?style=flat-square&logo=nginx&logoColor=white)
 
