@@ -18,12 +18,20 @@ Consistency · Resilience · Migration · AI-Native
 ![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-181717?style=flat-square&logo=spring&logoColor=white)
 ![JPA / QueryDSL](https://img.shields.io/badge/JPA%20%2F%20QueryDSL-181717?style=flat-square&logo=hibernate&logoColor=white)
 ![MyBatis](https://img.shields.io/badge/MyBatis-181717?style=flat-square)
+![OAuth2](https://img.shields.io/badge/OAuth2-181717?style=flat-square&logo=oauth&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-181717?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-181717?style=flat-square&logo=vite&logoColor=white)
 
 **Database**
 
 ![MySQL](https://img.shields.io/badge/MySQL-181717?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181717?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-181717?style=flat-square&logo=redis&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-181717?style=flat-square&logo=flyway&logoColor=white)
 
 **Architecture & Messaging**
 
@@ -36,10 +44,12 @@ Consistency · Resilience · Migration · AI-Native
 
 **DevOps & Cloud**
 
-![AWS](https://img.shields.io/badge/AWS%20EC2%20·%20RDS%20·%20CodeDeploy-181717?style=flat-square&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-181717?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-181717?style=flat-square&logo=cloudflare&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-181717?style=flat-square&logo=jenkins&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-181717?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-181717?style=flat-square&logo=githubactions&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-181717?style=flat-square&logo=nginx&logoColor=white)
 
 **AI**
 
